@@ -1,0 +1,55 @@
+/* VAMOS! サポートページ共通。ブランドの紫・濃紺・ライム */
+:root {
+  --purple: #4A2ABD;
+  --navy: #261A48;
+  --lime: #BCFF65;
+  --bg: #F6F4FA;
+  --card: #FFFFFF;
+  --text: #22203A;
+  --muted: #5E5A73;
+  --line: #E3DEEF;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Segoe UI", sans-serif;
+  line-height: 1.75;
+}
+header {
+  background: linear-gradient(135deg, var(--navy), var(--purple));
+  color: #fff;
+  padding: 28px 20px 24px;
+  border-bottom: 4px solid var(--lime);
+}
+header .inner, main { max-width: 760px; margin: 0 auto; }
+.brand { font-weight: 900; font-style: italic; font-size: 30px; letter-spacing: 0.5px; margin: 0; }
+.brand .bang { color: var(--lime); }
+.tagline { margin: 4px 0 0; opacity: 0.9; font-size: 15px; }
+nav { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+nav a {
+  color: #fff; text-decoration: none; font-size: 14px; font-weight: 600;
+  padding: 5px 12px; border-radius: 999px; background: rgba(255,255,255,0.15);
+}
+nav a:hover, nav a[aria-current="page"] { background: rgba(255,255,255,0.3); }
+main { padding: 24px 20px 48px; }
+section.lang {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 8px 24px 20px; margin-bottom: 24px;
+}
+h1 { font-size: 24px; color: var(--navy); margin: 18px 0 6px; }
+h2 { font-size: 18px; color: var(--purple); margin: 24px 0 6px; padding-top: 4px; border-top: 1px solid var(--line); }
+h1 + p.date { margin-top: 0; }
+p.date, small, .note { color: var(--muted); font-size: 14px; }
+ul { padding-left: 1.3em; }
+li { margin: 3px 0; }
+a { color: var(--purple); }
+.contact {
+  display: inline-block; margin: 6px 0; padding: 10px 18px; border-radius: 10px;
+  background: var(--purple); color: #fff; text-decoration: none; font-weight: 700;
+}
+dt { font-weight: 700; margin-top: 12px; color: var(--navy); }
+dd { margin: 2px 0 0; }
+footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 20px 32px; }
